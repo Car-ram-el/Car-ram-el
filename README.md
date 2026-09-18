@@ -2,15 +2,11 @@
 <h1 align="center">Hello 👋</h1>
 <!-- <h3 align="center">I'm a passionate software engineer</h3> -->
 
-- 🔭 I’m working on **projects I believe will help everyone**
+- 🔭 I’m working on projects I believe will help everyone
 
 - 🌱 I’m currently diving deep into **the exciting world of computer science**
 
-- 👯 I’m looking to collaborate on **fun, cool projects**
-
 - 👨‍💻 All of my projects are [here](https://github.com/Car-ram-el)
-
-- 📝 I write articles on compelling insights on tech.
 
 - ⚡ Quick question: **Why is it called a building if it's already built?**
 
